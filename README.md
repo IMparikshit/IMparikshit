@@ -1,27 +1,24 @@
 <div align="center">
 
 <!-- Waving Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=header&text=Parikshit%20Kapasiya&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=header&text=Parikshit%20Kapasiya&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%" />
 
-<!-- Dynamic Typing Header -->
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=720&lines=Graduate+Engineer+%7C+Data+Analyst+%26+Data+Science+Enthusiast;Exploring+Generative+AI+%26+Modern+Analytical+Tools;Turning+Complex+Data+into+Strategic+Business+Insights" alt="Typing SVG" />
+<!-- Fixed Typing Header (Short lines so nothing gets cut off!) -->
+<a href="https://github.com/IMparikshit">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=38BDF8&center=true&vCenter=true&width=550&lines=B.Tech+in+AI+%26+Data+Science;Data+Analyst+%26+Python+Developer;Exploring+Generative+AI+%26+LLMs;Turning+Data+into+Smart+Decisions" alt="Typing SVG" />
 </a>
 
 <p align="center">
-  <em>Engineering graduate with a strong analytical mindset—bridging Data Analytics, Data Science, and Generative AI to build impactful, data-driven solutions.</em>
+  <em>Graduate Engineer (AI & Data Science) with a strong analytical mindset—bridging Data Analytics, Machine Learning, and Generative AI to build impactful solutions.</em>
 </p>
 
-<!-- Social & Profile Badges (Update LinkedIn, Email & ORCID links!) -->
+<!-- Social & Profile Badges (Replace LinkedIn/Email/ORCID links or remove unused ones) -->
 <p align="center">
   <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:your.email@example.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://orcid.org/YOUR-ORCID-ID" target="_blank">
-    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" />
   </a>
   <img src="https://komarev.com/ghpvc/?username=IMparikshit&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
@@ -32,11 +29,11 @@
 
 ### 🧑‍💻 𝑨𝒃𝒐𝒖𝒕 𝑴𝒆
 
-- 🎓 **Background:** **Graduate Engineer** with hands-on experience designing end-to-end technical, IoT, and analytical projects.
-- 📊 **Core Expertise:** Skilled in **Data Analytics** and **Data Science**—specializing in data wrangling, exploratory data analysis (EDA), statistical insights, KPI modeling, and interactive dashboarding.
-- 🤖 **Next Frontier:** Actively exploring **Generative AI**, LLM workflows, prompt engineering, and next-gen AI tools to supercharge data analysis and automation.
-- 🚀 **Continuous Learner:** Always eager to adopt emerging technologies, refine problem-solving frameworks, and turn raw datasets into clear, actionable stories.
-- 💬 **Ask Me About:** Data Analytics, Python for Data Science, Power BI & Excel Dashboards, SQL queries, or Generative AI workflows.
+- 🎓 **Education:** **B.Tech in Artificial Intelligence & Data Science** (MIT Ujjain) | **JNV Ujjain** Alumnus.
+- 📊 **Core Expertise:** Skilled in **Data Analytics** and **Data Science**—specializing in data cleaning, exploratory data analysis (EDA), financial & retail KPI modeling, and interactive dashboards.
+- 🤖 **Next Frontier:** Actively learning **Generative AI**, LLM workflows, prompt engineering, and modern AI tools to automate and elevate data analysis.
+- 💡 **Engineering Mindset:** Experienced in building end-to-end projects spanning financial market analytics, retail profitability, computer vision, and IoT systems.
+- 💬 **Ask Me About:** Excel Dashboards, SQL Queries, Python Data Analysis, Power BI, or Generative AI tools.
 
 ---
 
@@ -56,7 +53,7 @@
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-025E8C?style=for-the-badge&logo=postgresql&logoColor=white)
 
-#### **Generative AI & Developer Ecosystem**
+#### **Generative AI & Developer Tools**
 ![Generative AI](https://img.shields.io/badge/Generative_AI-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 ![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-10A37F?style=for-the-badge&logo=openai&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -67,6 +64,58 @@
 
 ---
 
-### 📌 𝑭𝒆𝒂𝒕𝒖𝒓𝒆𝒅 𝑷𝒓𝒐𝒋𝒆𝒄𝒕𝒔 & 𝑷𝒐𝒓𝒕𝒇𝒐𝒍𝒊𝒐
+### 📌 𝑭𝒆𝒂𝒕𝒖𝒓𝒆𝒅 𝑷𝒓𝒐𝒋𝒆𝒄𝒕𝒔
 
-> *Explore my completed engineering and analytics projects below—or browse all repositories on my [GitHub Repositories Tab](https://github.com/IMparikshit?tab=repositories).*
+| Project | Highlights & Impact | Tech Stack |
+| :--- | :--- | :--- |
+| 📈 **[HDFC Stock Performance & Delivery Analysis](https://github.com/IMparikshit/HDFC-Stock-Performance-Institutional-Delivery-Analysis)** | Analyzed 21 years (2000–2021) of HDFC historical market data; tracked All-Time High/Low, VWAP, Institutional Delivery %, and Volume via dynamic PivotTables & slicers. | `Excel` `Financial KPIs` `Data Viz` |
+| 🛒 **[Retail Sales & Profitability Analytics](https://github.com/IMparikshit/Retail-Sales-Profitability-Analytics)** | Cleaned and analyzed 9,994 retail records to uncover regional sales trends, category profit margins, and discount impacts with interactive dashboards. | `Excel` `PivotTables` `EDA` |
+| 🔍 **AI Lens** | Computer-vision image recognition system built during engineering to identify real-world objects visually. | `Python` `Computer Vision` `AI` |
+| 🗑️ **Smart Automated Dustbin** | Sensor-driven automated waste management hardware prototype with hands-free lid actuation. | `IoT` `Embedded Systems` |
+
+<!-- Interactive Repo Cards (Directly linked to your real GitHub repos!) -->
+<div align="center">
+  <a href="https://github.com/IMparikshit/HDFC-Stock-Performance-Institutional-Delivery-Analysis">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=IMparikshit&repo=HDFC-Stock-Performance-Institutional-Delivery-Analysis&theme=tokyonight&hide_border=true" alt="HDFC Stock Analysis" />
+  </a>
+  <a href="https://github.com/IMparikshit/Retail-Sales-Profitability-Analytics">
+    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=IMparikshit&repo=Retail-Sales-Profitability-Analytics&theme=tokyonight&hide_border=true" alt="Retail Sales Analytics" />
+  </a>
+</div>
+
+---
+
+### 🎯 𝑪𝒖𝒓𝒓𝒆𝒏𝒕 𝑭𝒐𝒄𝒖𝒔 & 𝑹𝒐𝒂𝒅𝒎𝒂𝒑
+
+<details>
+<summary><b>Click to expand what I'm currently building & learning 🚀</b></summary>
+<br>
+
+- 🔹 **Generative AI & Prompt Engineering:** Leveraging LLMs and AI workflows to accelerate data cleaning, SQL generation, and automated insights.
+- 🔹 **Data Science & Machine Learning:** Building end-to-end predictive models and statistical pipelines in Python (`Pandas`, `NumPy`, `Scikit-Learn`).
+- 🔹 **Business Intelligence Storytelling:** Crafting clean, executive-ready Power BI and Excel dashboards.
+
+</details>
+
+---
+
+### 📊 𝑮𝒊𝒕𝑯𝒖𝒃 𝑨𝒏𝒂𝒍𝒚𝒕𝒊𝒄𝒔 & 𝑨𝒄𝒕𝒊𝒗𝒊𝒕𝒚
+
+<div align="center">
+  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=IMparikshit&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" />
+  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=IMparikshit&layout=compact&langs_count=6&theme=tokyonight&hide_border=true" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=IMparikshit&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</div>
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=IMparikshit&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
+</div>
+
+---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
+</div>
